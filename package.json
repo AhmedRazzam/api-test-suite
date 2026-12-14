@@ -1,0 +1,13 @@
+{
+  "name": "dummyjson-api-test-suite",
+  "version": "1.0.0",
+  "description": "Automated API tests for DummyJSON, run with Newman",
+  "scripts": {
+    "test": "newman run postman/DummyJSON.postman_collection.json -e postman/DummyJSON.postman_environment.json --reporters cli,json --reporter-json-export reports/results.json",
+    "test:html": "newman run postman/DummyJSON.postman_collection.json -e postman/DummyJSON.postman_environment.json --reporters cli,htmlextra --reporter-htmlextra-export reports/report.html"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
